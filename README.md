@@ -9,10 +9,10 @@ Live Production: [mentawaisurfjourney.com](https://mentawaisurfjourney.com)
 ## Preview
 
 ### Landing Page & Availability Search
-[docs/images/landing-page.png]
+<img src="docs/images/landing-page.png" alt="Mentawai Surf Journey Landing Page" width="100%" />
 
 ### Executive Dashboard (Admin Console)
-[docs/images/executive-dashboard.png]
+<img src="docs/images/executive-dashboard.png" alt="MSJ Executive Dashboard" width="100%" />
 
 ---
 
