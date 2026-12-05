@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Mentawai Surf Journey image placeholder</title>
+<desc id="desc">A simple local illustration of ocean waves, the island horizon and a palm tree. Upload a photograph in the CMS to replace this placeholder.</desc>
+<rect width="1600" height="900" fill="#073B43"/>
+<circle cx="1180" cy="240" r="155" fill="#F3E9D2" opacity=".96"/>
+<path d="M0 450 C210 380 360 490 560 450 S900 390 1110 450 1400 470 1600 410 L1600 900 L0 900Z" fill="#F3E9D2"/>
+<path d="M0 525 C190 445 330 565 520 505 S840 450 1020 520 1380 535 1600 480 L1600 900 L0 900Z" fill="#073B43"/>
+<path d="M0 630 C220 565 360 685 590 622 S920 560 1120 620 1410 665 1600 600" fill="none" stroke="#F3E9D2" stroke-width="26" stroke-linecap="round"/>
+<path d="M0 735 C220 665 380 785 620 720 S920 670 1160 730 1390 760 1600 710" fill="none" stroke="#F3E9D2" stroke-width="13" stroke-linecap="round" opacity=".8"/>
+<path d="M1080 480 L1120 240" stroke="#073B43" stroke-width="25" stroke-linecap="round"/>
+<path d="M1120 250 C1045 188 1005 196 965 216 C1025 224 1065 246 1095 274 C1030 270 990 294 960 330 C1026 316 1072 304 1112 286 C1088 342 1096 378 1127 400 C1139 354 1142 322 1135 286 C1185 330 1236 335 1280 324 C1248 286 1195 262 1146 264 C1199 242 1226 204 1230 170 C1182 184 1144 210 1120 250Z" fill="#F3E9D2"/>
+</svg>
